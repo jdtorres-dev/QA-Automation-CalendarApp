@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify Start Date input accepts today's date after opening the New Meeting form.</description>
+   <name>TC21_Verify StartDateTime and EndDateTime Field Accepts Valid Value</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>777d4d01-d68c-4862-8dc1-975019add826</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5348437a-16c5-4534-8ddd-5e31f7d0e8de</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3cea9ae8-1422-47c6-bea4-4c48c974c9ff</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>eb991cda-55c6-4d85-b8a8-e4b1ba49de5a</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ac11d3a0-fa60-4f1a-b67e-8556a477bafb</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/calendar/create'</defaultValue>
+      <description></description>
+      <id>5348437a-16c5-4534-8ddd-5e31f7d0e8de</id>
+      <masked>false</masked>
+      <name>expectedCreateMeetingUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>3cea9ae8-1422-47c6-bea4-4c48c974c9ff</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>eb991cda-55c6-4d85-b8a8-e4b1ba49de5a</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>ac11d3a0-fa60-4f1a-b67e-8556a477bafb</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify Start Time field accepts a future time after opening the New Meeting form. Reuses TC6_Validate New Meeting Button Function for login and New Meeting navigation.</description>
+   <name>TC18_Verify Start Time Field Accepts Future Time</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ace58cad-b06d-4b1d-a05c-749066131ea4</testCaseGuid>
+</TestCaseEntity>

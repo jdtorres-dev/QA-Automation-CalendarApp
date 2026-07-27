@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Reuses TC2_Valid Login Creds for login, opens the New Meeting form, clicks Next while all required fields are empty, and verifies the user remains on Details with required-field validation messages displayed.</description>
+   <name>TC13_Validate User Cannot Proceed With Empty Required Fields</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cf768884-33e0-4e4b-8545-01322ee5e194</testCaseGuid>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>de3d2a1a-c7dc-4e53-a6c7-88dfa61bd329</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>20c16342-4f71-4b07-93ef-c8da20a1a1ae</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>7676049e-e6ce-45b0-8edf-30eeaa27a8ab</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/calendar/create'</defaultValue>
+      <description></description>
+      <id>25693e12-8f8f-4701-8ffc-2ddeb9aadbed</id>
+      <masked>false</masked>
+      <name>newMeetingUrl</name>
+   </variable>
+</TestCaseEntity>

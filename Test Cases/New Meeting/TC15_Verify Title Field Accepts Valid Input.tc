@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Reuses TC6_Validate New Meeting Button Function for login and opening the New Meeting form, enters a valid meeting title, and verifies the title is accepted without title-field errors.</description>
+   <name>TC15_Verify Title Field Accepts Valid Input</name>
+   <tag>GenAI</tag>
+   <comment>Scenario: Verify the Title field accepts valid input. Step: Enter a valid meeting title. Expected: The title is accepted without errors.</comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7e8ff105-48d5-458e-a86a-b7f64c67c996</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f9bf1753-aae6-44b7-b18f-0ff20200de90</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2e37c3b8-4f79-4f60-a38c-dc6d515f0b81</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>224225a7-4137-48bb-a5b1-516036e41280</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3473b5a5-cf8d-47b1-93d3-b7e892356ad5</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>f9bf1753-aae6-44b7-b18f-0ff20200de90</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>2e37c3b8-4f79-4f60-a38c-dc6d515f0b81</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>224225a7-4137-48bb-a5b1-516036e41280</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/calendar/create'</defaultValue>
+      <description></description>
+      <id>3473b5a5-cf8d-47b1-93d3-b7e892356ad5</id>
+      <masked>false</masked>
+      <name>expectedCreateMeetingUrl</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Logs in to Calendar UAT with valid credentials and verifies the Calendar App header is visible after successful login.</description>
+   <name>TC2_Valid Login Creds</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>338bc7a9-5201-4436-a418-a6a5c5d56233</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>878c1e17-b953-475b-8c4e-3c17082238d0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fe04f7e9-b46d-41c2-8f42-d6ceafd2a3ba</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e059097b-ea70-47da-b974-aba0b99f3f32</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>8a2d7f83-a25c-44d3-98f2-82977916ca91</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>aaf51a13-a0b1-4031-88d0-c40f033b6ca0</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>679c7311-3937-4854-802d-db42c3aea1da</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description></description>
+      <id>5fb773a8-a976-471b-87b3-1ecb9890a58a</id>
+      <masked>false</masked>
+      <name>closeBrowserAfterLogin</name>
+   </variable>
+</TestCaseEntity>

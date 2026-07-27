@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Logs in using &quot;Test Cases/Login/TC2_Valid Login Creds&quot;, clicks the Invitations navigation button, and verifies the Invitations page opens at the expected URL.</description>
+   <name>TC8_Validate Invitations Page Opens</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c03ae183-7bd7-47b8-b7d9-dbce6faa2fe6</testCaseGuid>
+</TestCaseEntity>

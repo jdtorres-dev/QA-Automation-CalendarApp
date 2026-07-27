@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Reuses TC2_Valid Login Creds for login, then validates the Scheduled Today panel shows no meetings and the empty-state message No meetings scheduled today.</description>
+   <name>TC7_Validate No Meetings Scheduled Today Panel</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f8ef4121-088c-4fbc-8f32-5e19341530a1</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5b5ee094-63c3-4748-8937-6e89b8632278</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>37ac4f36-d4ad-48d7-8a44-4d304d4832fd</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>feb70ab6-b4e8-480d-8917-7b3f9ca722ec</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description>Valid username for login reused by TC2.</description>
+      <id>5b5ee094-63c3-4748-8937-6e89b8632278</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description>Valid password for login reused by TC2.</description>
+      <id>37ac4f36-d4ad-48d7-8a44-4d304d4832fd</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description>Calendar UAT URL reused by TC2.</description>
+      <id>feb70ab6-b4e8-480d-8917-7b3f9ca722ec</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Logs in to Seven Seven UAT with valid credentials, clicks Calendar UAT, switches to the Calendar UAT window/tab if needed, and verifies redirect to Calendar UAT page.</description>
+   <name>TC1_Valid Login and Open Calendar UAT</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>126588fa-5111-4275-9cd1-b08b655b7354</testCaseGuid>
+   <variable>
+      <defaultValue>'https://77soft.us-east-2.elasticbeanstalk.com/login'</defaultValue>
+      <description>Seven Seven UAT login URL</description>
+      <id>dc71844a-f9c6-4650-b1fc-01d5fb5d604a</id>
+      <masked>false</masked>
+      <name>loginUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description>Valid username for login</description>
+      <id>0e1e9852-b3f2-4110-b675-d2edc64558d6</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description>Valid password for login</description>
+      <id>8ed4cb30-7796-432b-b2e8-bbe26be31c4b</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/calendar'</defaultValue>
+      <description>Expected Calendar UAT URL after clicking the app</description>
+      <id>24058bc9-7788-49a0-b981-2272ed511b17</id>
+      <masked>false</masked>
+      <name>expectedCalendarUrl</name>
+   </variable>
+</TestCaseEntity>

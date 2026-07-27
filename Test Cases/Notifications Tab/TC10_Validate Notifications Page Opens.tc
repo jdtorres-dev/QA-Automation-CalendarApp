@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Logs in using &quot;Test Cases/Login/TC2_Valid Login Creds&quot;, clicks the Notifications navigation button, and verifies the Notifications page opens at the expected URL.</description>
+   <name>TC10_Validate Notifications Page Opens</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fa29f780-9281-4981-8041-8dea818d77bc</testCaseGuid>
+</TestCaseEntity>

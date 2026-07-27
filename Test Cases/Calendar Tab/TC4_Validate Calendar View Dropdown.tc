@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Reuses TC2_Valid Login Creds for login, then validates the Calendar view dropdown default option is Week, contains Month and Day options, and verifies the Calendar UI changes when selecting Month and Day.</description>
+   <name>TC4_Validate Calendar View Dropdown</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4a65b2a2-eed1-4c2a-b6e5-8aba1af0bfc2</testCaseGuid>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>a55c2c46-b58e-4d4c-943e-2b601fecc08c</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>19c547bd-adf7-49dd-a83f-cd36061cbf1f</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>4eabacd8-0f80-4eaa-a66e-a434ad875c93</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+</TestCaseEntity>

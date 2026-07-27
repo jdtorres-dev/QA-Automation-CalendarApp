@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify End Date cannot be earlier than Start Date. Reuses TC6_Validate New Meeting Button Function for login and New Meeting button redirection, inputs an End Date earlier than the Start Date, clicks Next, and verifies validation is displayed and the meeting cannot be created.</description>
+   <name>TC20_Verify End Date Cannot Be Earlier Than Start Date</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7a25604e-0698-4105-a174-be866e8ac4ff</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>612af206-33ec-4df0-b4ad-e69104cfd8b9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a77585af-a6ae-48ed-93d9-181dddde459f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9388010d-b76b-488e-af3b-124126faf6c8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3bec50f4-4879-4338-81bb-a9dd473dec78</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>9d8ec141-7e32-455e-9b3d-9554f26ed1c7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a3ee6f55-dd27-49eb-a3dd-affdf342c4a7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bce8b682-a536-4a62-8750-fdbf1a6d0208</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'2026-01-10'</defaultValue>
+      <description>Valid Start Date to enter in the New Meeting form.</description>
+      <id>612af206-33ec-4df0-b4ad-e69104cfd8b9</id>
+      <masked>false</masked>
+      <name>startDate</name>
+   </variable>
+   <variable>
+      <defaultValue>'2026-01-09'</defaultValue>
+      <description>Invalid End Date earlier than Start Date.</description>
+      <id>a77585af-a6ae-48ed-93d9-181dddde459f</id>
+      <masked>false</masked>
+      <name>endDate</name>
+   </variable>
+   <variable>
+      <defaultValue>'Invalid End Date Validation Meeting'</defaultValue>
+      <description>Meeting title used for this negative validation test.</description>
+      <id>9388010d-b76b-488e-af3b-124126faf6c8</id>
+      <masked>false</masked>
+      <name>meetingTitle</name>
+   </variable>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>3bec50f4-4879-4338-81bb-a9dd473dec78</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>9d8ec141-7e32-455e-9b3d-9554f26ed1c7</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>a3ee6f55-dd27-49eb-a3dd-affdf342c4a7</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/calendar/create'</defaultValue>
+      <description></description>
+      <id>bce8b682-a536-4a62-8750-fdbf1a6d0208</id>
+      <masked>false</masked>
+      <name>expectedCreateMeetingUrl</name>
+   </variable>
+</TestCaseEntity>

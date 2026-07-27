@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Reuses TC2_Valid Login Creds for login, opens the New Meeting form, clicks the Calendar bookmark link, and verifies navigation back to the Calendar page.</description>
+   <name>TC14_Validate Calendar Bookmark Returns To Calendar Page</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>18db63bc-45ba-41e4-a656-0c6bda7ebdb4</testCaseGuid>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>5c55a2be-7278-4a14-aef7-682b053145bd</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>48df29b2-f9ac-4457-9b34-19d291d84ae0</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>640124e5-8b43-4ea7-9db7-041b0d455472</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'.*/calendar/create/?$'</defaultValue>
+      <description></description>
+      <id>d549bf83-cac0-4b93-83de-85693003ca14</id>
+      <masked>false</masked>
+      <name>expectedNewMeetingUrlPattern</name>
+   </variable>
+   <variable>
+      <defaultValue>'.*/calendar/?$'</defaultValue>
+      <description></description>
+      <id>5dab501a-b7de-4cad-8b3b-9a2ff6d285b1</id>
+      <masked>false</masked>
+      <name>expectedCalendarUrlPattern</name>
+   </variable>
+</TestCaseEntity>

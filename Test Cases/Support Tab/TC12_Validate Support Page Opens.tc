@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Logs in using &quot;Test Cases/Login/TC2_Valid Login Creds&quot;, clicks the Support navigation button, switches to the new tab, and verifies the Support page opens at the expected URL.</description>
+   <name>TC12_Validate Support Page Opens</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ba1272a-e3bd-4d12-ae05-18093e0a13c7</testCaseGuid>
+</TestCaseEntity>

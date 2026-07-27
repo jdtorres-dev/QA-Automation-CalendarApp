@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Reuses TC2_Valid Login Creds for login, then validates the Show work week button toggles the calendar UI and changes visual state.</description>
+   <name>TC5_Validate Show Work Week Button</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e1d39344-7cb6-40e4-bc46-e67158240ec1</testCaseGuid>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>e43975ce-bf63-43d8-aafc-a91e459eb54d</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>9139b8fa-c92d-4fd2-bba2-9fea9ed3a0e1</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>c06ec2c4-d4a4-454f-b1fc-f0a6748e4930</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+</TestCaseEntity>

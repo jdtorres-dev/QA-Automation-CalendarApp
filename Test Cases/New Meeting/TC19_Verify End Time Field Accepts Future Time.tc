@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify End Time field accepts a future time after opening the New Meeting form. Reuses TC6_Validate New Meeting Button Function for login and New Meeting navigation.</description>
+   <name>TC19_Verify End Time Field Accepts Future Time</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0fb42b89-43b6-482c-9f7b-376f990aec2d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7cb6685b-cb74-45e5-b3d4-5fd2d9beb1fa</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d990622d-183a-418f-9474-ec2578ad91f1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>42deb6e1-104f-417d-afd7-1467de934b69</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ddc01a09-482e-49c6-9fe6-8960c21bbacd</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>7cb6685b-cb74-45e5-b3d4-5fd2d9beb1fa</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>d990622d-183a-418f-9474-ec2578ad91f1</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>42deb6e1-104f-417d-afd7-1467de934b69</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/calendar/create'</defaultValue>
+      <description></description>
+      <id>ddc01a09-482e-49c6-9fe6-8960c21bbacd</id>
+      <masked>false</masked>
+      <name>expectedCreateMeetingUrl</name>
+   </variable>
+</TestCaseEntity>
