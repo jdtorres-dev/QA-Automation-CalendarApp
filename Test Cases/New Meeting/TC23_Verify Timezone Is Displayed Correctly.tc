@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Reuses TC6_Validate New Meeting Button Function for login and New Meeting creation redirection, verifies the Timezone section is displayed, opens the meeting time zone modal from the Timezone link, and verifies the user can interact with the time zone dropdown or Use current time zone button. Updated to avoid clicking a detected but non-clickable dropdown wrapper by preferring the Use current time zone button when it is available and only clicking a dropdown when it is actually clickable.</description>
+   <name>TC23_Verify Timezone Is Displayed Correctly</name>
+   <tag>GenAI</tag>
+   <comment>Scenario: Verify Timezone is displayed correctly. Steps: Reuse TC6 for login and New Meeting page redirection; view the Timezone section; click the Timezone link; verify the meeting time zone modal is displayed; interact with either the Use current time zone button or a clickable time zone dropdown.</comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>30e2ac70-a62c-4005-aa9f-adde50990cf9</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f14d78b1-a42d-4ad7-8ac4-f4a00db4e426</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>bcc4046a-4ac4-4933-9d97-e3c7fb95ce2e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6371bb24-17a6-47ea-86c2-92e3d9bf0bbe</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>69d595a6-fc90-4ee7-a3f1-e47b5d1c0320</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>92963e82-acaf-445e-b6d5-fb7285a42fd3</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'77-0000'</defaultValue>
+      <description></description>
+      <id>f725ad75-581d-487e-a43b-4adb84ac48f4</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>'P@ssw0rd1'</defaultValue>
+      <description></description>
+      <id>bb77dc0d-c7c9-4e18-bf31-7977a44475ba</id>
+      <masked>true</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/'</defaultValue>
+      <description></description>
+      <id>3704d69c-91fd-41ac-a698-ea983f7e73f5</id>
+      <masked>false</masked>
+      <name>appUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/calendar/create'</defaultValue>
+      <description></description>
+      <id>5b0894b3-8d96-42e3-acfb-5c8b82be40c8</id>
+      <masked>false</masked>
+      <name>expectedCreateMeetingUrl</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description></description>
+      <id>81cc4f86-4fe8-49a2-aabb-b51552614be3</id>
+      <masked>false</masked>
+      <name>closeBrowserAfterTest</name>
+   </variable>
+</TestCaseEntity>

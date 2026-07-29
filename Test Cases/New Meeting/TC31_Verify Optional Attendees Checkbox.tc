@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify Optional Attendees checkbox by first selecting a required attendee using a separate search input, enabling Add Optional Attendees, confirming the Optional Attendees field appears, then entering a valid optional attendee search.</description>
+   <name>TC31_Verify Optional Attendees Checkbox</name>
+   <tag>GenAI</tag>
+   <comment>Reuses &quot;Test Cases/New Meeting/TC27_Verify Description Field Accepts Text&quot; for the meeting setup, searches Required Attendees with requiredAttendeeSearchText, clicks the first required attendee option, then validates Optional Attendees controls.</comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3925e4e1-408d-43d9-b073-e56bfee42435</testCaseGuid>
+   <variable>
+      <defaultValue>'jtorres2@77global.biz'</defaultValue>
+      <description>Different employee name or email to search in Required Attendees before enabling Optional Attendees.</description>
+      <id>4d4e3718-8ccd-4d89-acc2-fb6c9a9e0d5c</id>
+      <masked>false</masked>
+      <name>requiredAttendeeSearchText</name>
+   </variable>
+   <variable>
+      <defaultValue>'Jeffrey'</defaultValue>
+      <description>Employee name or email to search in Optional Attendees.</description>
+      <id>66197f7a-fdd1-4cbb-a813-c99c4431a164</id>
+      <masked>false</masked>
+      <name>searchText</name>
+   </variable>
+   <variable>
+      <defaultValue>'Jeffrey Torres'</defaultValue>
+      <description>Expected matching optional attendee name displayed in the results.</description>
+      <id>3f14b071-9d48-439d-a143-87cfce1b5832</id>
+      <masked>false</masked>
+      <name>expectedAttendeeName</name>
+   </variable>
+   <variable>
+      <defaultValue>'jtorres2@77global.biz'</defaultValue>
+      <description>Expected matching optional attendee email displayed in the results.</description>
+      <id>357d0477-8362-472f-8bbe-341fb0160c09</id>
+      <masked>false</masked>
+      <name>expectedAttendeeEmail</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description>Close browser after this test case completes.</description>
+      <id>b7596952-1b4d-4201-837a-6ec77f60ca0c</id>
+      <masked>false</masked>
+      <name>closeBrowserAfterTest</name>
+   </variable>
+</TestCaseEntity>

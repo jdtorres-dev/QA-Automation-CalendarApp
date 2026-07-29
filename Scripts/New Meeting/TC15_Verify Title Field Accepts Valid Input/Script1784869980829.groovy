@@ -44,5 +44,7 @@ WebUI.verifyElementAttributeValue(findTestObject('Object Repository/Page_New_Mee
 
 WebUI.verifyElementNotPresent(findTestObject('Object Repository/Page_New_Meeting/error_Title_Any'), 2)
 
-WebUI.closeBrowser()
+if (closeBrowserAfterTest.toString().toBoolean()) {
+	WebUI.closeBrowser()
+}
 

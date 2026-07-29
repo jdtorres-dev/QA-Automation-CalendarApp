@@ -31,6 +31,12 @@
       <value></value>
       <variableId>ac11d3a0-fa60-4f1a-b67e-8556a477bafb</variableId>
    </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a9ff55cb-f959-49ba-b169-6c9c46b7c4e7</variableId>
+   </variableLinks>
    <variable>
       <defaultValue>'https://calendar-77-uat.ap-southeast-1.elasticbeanstalk.com/calendar/create'</defaultValue>
       <description></description>
@@ -58,5 +64,12 @@
       <id>ac11d3a0-fa60-4f1a-b67e-8556a477bafb</id>
       <masked>false</masked>
       <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description></description>
+      <id>a9ff55cb-f959-49ba-b169-6c9c46b7c4e7</id>
+      <masked>false</masked>
+      <name>closeBrowserAfterTest</name>
    </variable>
 </TestCaseEntity>

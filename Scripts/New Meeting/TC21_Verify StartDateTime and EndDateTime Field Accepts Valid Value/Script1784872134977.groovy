@@ -12,7 +12,7 @@ import java.time.format.DateTimeFormatter
 // Login and Navigate
 // ===============================
 WebUI.callTestCase(
-	findTestCase('Test Cases/Calendar Tab/TC6_Validate New Meeting Button Function'),
+	findTestCase('Test Cases/New Meeting/TC15_Verify Title Field Accepts Valid Input'),
 	[
 		('username') : username,
 		('password') : password,
@@ -74,7 +74,11 @@ WebUI.verifyElementAttributeValue(
 // ===============================
 // Set Start Time
 // ===============================
-setTime(startTimeField, startTime)
+setTime(
+    findTestObject('Page_New_Meeting/input_Start_Time'),
+    'startTime',
+    startTime
+)
 
 // ===============================
 // Set End Date
@@ -90,9 +94,15 @@ WebUI.verifyElementAttributeValue(
 // ===============================
 // Set End Time
 // ===============================
-setTime(endTimeField, endTime)
+setTime(
+    findTestObject('Page_New_Meeting/input_End_Time'),
+    'endTime',
+    endTime
+)
 
-
+if (closeBrowserAfterTest.toString().toBoolean()) {
+	WebUI.closeBrowser()
+}
 
 // =================================================
 // Reusable Methods
@@ -118,21 +128,30 @@ void setHTML5Date(TestObject object, String elementId, String dateValue) {
 
 
 
-void setTime(TestObject object, String timeValue) {
+void setTime(TestObject object, String elementId, String timeValue) {
 
-	WebUI.verifyElementVisible(object)
-	WebUI.verifyElementClickable(object)
+    WebUI.verifyElementVisible(object)
+    WebUI.verifyElementClickable(object)
 
-	WebUI.click(object)
+    WebUI.executeJavaScript("""
+        let element = document.getElementById('${elementId}');
 
-	WebUI.setText(object, timeValue)
+        let setter = Object.getOwnPropertyDescriptor(
+            HTMLInputElement.prototype,
+            'value'
+        ).set;
 
-	String actualValue = WebUI.getAttribute(object, 'value')
+        setter.call(element, '${timeValue}');
 
-	WebUI.verifyMatch(
-		actualValue,
-		timeValue,
-		false,
-		FailureHandling.STOP_ON_FAILURE
-	)
+        element.dispatchEvent(new Event('input', { bubbles: true }));
+        element.dispatchEvent(new Event('change', { bubbles: true }));
+        element.blur();
+    """, null)
+
+    WebUI.verifyElementAttributeValue(
+        object,
+        'value',
+        timeValue,
+        5
+    )
 }

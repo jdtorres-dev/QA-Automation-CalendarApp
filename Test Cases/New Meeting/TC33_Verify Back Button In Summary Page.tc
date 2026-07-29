@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify Back button in summary page: reuse TC32 to complete required fields and navigate to the Summary page, click Back, and confirm the user returns to the previous New Meeting page without errors.</description>
+   <name>TC33_Verify Back Button In Summary Page</name>
+   <tag>GenAI</tag>
+   <comment>Reuses &quot;Test Cases/New Meeting/TC32_Verify Next Button With All Required Fields Completed&quot; with closeBrowserAfterTest=false, clicks the Summary page Back button, then verifies the New Meeting form is displayed again.</comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>dfb1ec2b-114f-4739-a4a7-1e545759dba1</testCaseGuid>
+   <variable>
+      <defaultValue>'Jeffrey'</defaultValue>
+      <description>Employee name or email to search in Required Attendees.</description>
+      <id>f51af85c-920b-4150-bcc6-c1040ca97cac</id>
+      <masked>false</masked>
+      <name>searchText</name>
+   </variable>
+   <variable>
+      <defaultValue>'Jeffrey Torres'</defaultValue>
+      <description>Expected matching attendee name to select.</description>
+      <id>33a9fbb0-7c8f-4dd7-bf55-e5716f2f3985</id>
+      <masked>false</masked>
+      <name>expectedAttendeeName</name>
+   </variable>
+   <variable>
+      <defaultValue>'jtorres2@77global.biz'</defaultValue>
+      <description>Expected matching attendee email to select.</description>
+      <id>2cca11a2-7454-4e21-95bd-b7ced343a779</id>
+      <masked>false</masked>
+      <name>expectedAttendeeEmail</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description>Close browser after this test case completes.</description>
+      <id>5f849879-03e8-4537-b07d-06a9e74956cc</id>
+      <masked>false</masked>
+      <name>closeBrowserAfterTest</name>
+   </variable>
+</TestCaseEntity>

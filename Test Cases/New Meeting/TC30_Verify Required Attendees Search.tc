@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify Required Attendees search by entering a valid employee name or email and confirming matching attendee options are displayed. Reuses TC27 setup.</description>
+   <name>TC30_Verify Required Attendees Search</name>
+   <tag>GenAI</tag>
+   <comment>Reuses &quot;Test Cases/New Meeting/TC27_Verify Description Field Accepts Text&quot; with closeBrowserAfterTest=false, then searches Required Attendees using dynamic searchText defaulting to &quot;Jeffrey Torres&quot;.</comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2d181081-a6a0-4266-b77b-e4da8ba08d24</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8461ffa2-834d-4833-83ce-29b110ea253c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2e38e620-8438-44a3-baad-6753dc040d25</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>91df8fe8-da71-4596-ba2c-b19d3c3722a2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a1e7efce-076d-4439-b933-232124d8bc1d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'Jeffrey'</defaultValue>
+      <description>Employee name or email to search in Required Attendees.</description>
+      <id>8461ffa2-834d-4833-83ce-29b110ea253c</id>
+      <masked>false</masked>
+      <name>searchText</name>
+   </variable>
+   <variable>
+      <defaultValue>'Jeffrey Torres'</defaultValue>
+      <description>Expected matching attendee name displayed in the results.</description>
+      <id>2e38e620-8438-44a3-baad-6753dc040d25</id>
+      <masked>false</masked>
+      <name>expectedAttendeeName</name>
+   </variable>
+   <variable>
+      <defaultValue>'jtorres2@77global.biz'</defaultValue>
+      <description>Expected matching attendee email displayed in the results.</description>
+      <id>91df8fe8-da71-4596-ba2c-b19d3c3722a2</id>
+      <masked>false</masked>
+      <name>expectedAttendeeEmail</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description>Close browser after this test case completes.</description>
+      <id>a1e7efce-076d-4439-b933-232124d8bc1d</id>
+      <masked>false</masked>
+      <name>closeBrowserAfterTest</name>
+   </variable>
+</TestCaseEntity>

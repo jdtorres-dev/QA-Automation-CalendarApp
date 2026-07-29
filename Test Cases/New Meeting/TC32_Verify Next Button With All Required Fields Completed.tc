@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify Next button with all required fields completed: fill all mandatory fields, click Next, and confirm the user proceeds to the Summary page. Reuses TC30 setup.</description>
+   <name>TC32_Verify Next Button With All Required Fields Completed</name>
+   <tag>GenAI</tag>
+   <comment>Reuses &quot;Test Cases/New Meeting/TC30_Verify Required Attendees Search&quot; with closeBrowserAfterTest=false, selects the matching required attendee, clicks Next, then verifies the Summary page is reached.</comment>
+   <origin>STUDIOASSIST</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0806277a-f00e-4337-acba-bbabc60ed3c0</testCaseGuid>
+   <variable>
+      <defaultValue>'Jeffrey'</defaultValue>
+      <description>Employee name or email to search in Required Attendees.</description>
+      <id>deb4d3b9-a5a4-4928-9b89-6316efe88893</id>
+      <masked>false</masked>
+      <name>searchText</name>
+   </variable>
+   <variable>
+      <defaultValue>'Jeffrey Torres'</defaultValue>
+      <description>Expected matching attendee name to select.</description>
+      <id>2c48c7aa-d3d7-47b8-905e-3c1df087ce57</id>
+      <masked>false</masked>
+      <name>expectedAttendeeName</name>
+   </variable>
+   <variable>
+      <defaultValue>'jtorres2@77global.biz'</defaultValue>
+      <description>Expected matching attendee email to select.</description>
+      <id>7d1c8eaf-4d86-42db-9464-10c593a58aa3</id>
+      <masked>false</masked>
+      <name>expectedAttendeeEmail</name>
+   </variable>
+   <variable>
+      <defaultValue>true</defaultValue>
+      <description>Close browser after this test case completes.</description>
+      <id>0969fe3f-3eb2-4ca7-ac2d-43c813e0cb98</id>
+      <masked>false</masked>
+      <name>closeBrowserAfterTest</name>
+   </variable>
+</TestCaseEntity>
